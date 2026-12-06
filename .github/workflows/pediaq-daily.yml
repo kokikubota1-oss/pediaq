@@ -1,7 +1,5 @@
 name: PediaQ daily question and manga
 on:
-  schedule:
-    - cron: '15 18 * * *' # 03:15 JST; GitHub schedule is UTC and may run late
   workflow_dispatch:
 permissions:
   contents: write
